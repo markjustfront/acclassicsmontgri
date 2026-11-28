@@ -8,14 +8,14 @@ window.PODCAST = {
   launchDate: "2026-10-12",
   // Disc de la setmana: { month: "Setmana del 12 d'octubre", artist: "", album: "", year: 1975, song: "", cover: "", note: "", carYear: "" } or null
   discDelMes: {
-    month: "Setmana del 23 de novembre",
-    artist: "The Cars",
-    album: "The Cars",
-    year: 1978,
-    song: "Just What I Needed",
+    month: "Setmana del 30 de novembre",
+    artist: "Bob Dylan",
+    album: "Highway 61 Revisited",
+    year: 1965,
+    song: "Like a Rolling Stone",
     cover: "",
-    spotify: "https://open.spotify.com/album/4tJPWT4r4FSKwy784Qs1Fq",
-    note: "El 1978, mentre el nostre cotxe de la setmana, el Renault 18, arribava als concessionaris, The Cars debutaven amb «Just What I Needed»: just el que necessitaven les famílies d'aquella època, que van trobar en el 18 una berlina ampla, assequible i pensada per a tot el món."
+    spotify: "https://open.spotify.com/album/6YabPKtZAjxwyWbuO9p4ZD",
+    note: "El 30 d'agost del 1965, poques setmanes abans que el nostre cotxe de la setmana, l'Opel Kadett B, debutés al Saló de Frankfurt, Bob Dylan publicava Highway 61 Revisited, obert amb «Like a Rolling Stone». I al mateix disc hi ha «From a Buick 6»: Buick, justament, la marca dels concessionaris que van vendre el Kadett als Estats Units."
   },
   // Newest first. spotifyEpisode = "https://open.spotify.com/episode/XXXX"
   // Leave spotifyEpisode "" while an episode is not on Spotify yet: no player is shown,

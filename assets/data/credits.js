@@ -1498,6 +1498,41 @@ window.imageCredits = {
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Renault_18_Turbo._1984._(43150919150).jpg",
     "file": "Renault 18 Turbo. 1984. (43150919150).jpg"
+  },
+  "images/revista/n08-opel-kadett-b/hero.jpg": {
+    "author": "Charles01",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Opel_Kadett_B_4-door_at_Schaffen-Diest_Fly-drive_2018.jpg",
+    "file": "Opel Kadett B 4-door at Schaffen-Diest Fly-drive 2018.jpg"
+  },
+  "images/revista/n08-opel-kadett-b/coupe-taronja.jpg": {
+    "author": "ChristianSchd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Opel_Kadett_B_1969.jpg",
+    "file": "Opel Kadett B 1969.jpg"
+  },
+  "images/revista/n08-opel-kadett-b/quadre.jpg": {
+    "author": "Luc106",
+    "license": "Domini públic",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Opel-Kadett-B-Cockpit.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Opel-Kadett-B-Cockpit.JPG",
+    "file": "Opel-Kadett-B-Cockpit.JPG"
+  },
+  "images/revista/n08-opel-kadett-b/rallye.jpg": {
+    "author": "MercurySable99",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1968_Opel_Rallye_Kadett_Sport_Coupe,_front_left,_07-21-2024.jpg",
+    "file": "1968 Opel Rallye Kadett Sport Coupe, front left, 07-21-2024.jpg"
+  },
+  "images/revista/n08-opel-kadett-b/us-1971.jpg": {
+    "author": "Cdgoin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1971_Opel_Kadett_4dr_(36D),_US_model,_front_right.jpg",
+    "file": "1971 Opel Kadett 4dr (36D), US model, front right.jpg"
   }
 };
 
