@@ -3,6 +3,19 @@
 // afegeix-hi una entrada en aquest array (la més nova, a dalt) i les fotos a images/revista/<id>/.
 window.revistaIndex = [
   {
+    id: 'n08-opel-kadett-b',
+    num: 8,
+    title: 'Opel Kadett B: el petit de Bochum que va posar mig món sobre rodes',
+    standfirst: 'Es va presentar a Frankfurt el 1965, el van vendre els concessionaris Buick als Estats Units i, quan es va jubilar el 1973, ja n’havien sortit 2.691.300.',
+    date: '2026-11-30',
+    dateLabel: 'Setmana del 30 de novembre de 2026',
+    car: 'Opel Kadett B',
+    carId: 160,
+    carFile: 'assets/data/cars/opel/kadett-b.js',
+    hero: 'images/revista/n08-opel-kadett-b/hero.jpg',
+    dataFile: 'assets/data/revista/n08-opel-kadett-b.js'
+  },
+  {
     id: 'n07-renault-18',
     num: 7,
     title: 'Renault 18: la berlina de Flins que va voler ser de tot el món',
