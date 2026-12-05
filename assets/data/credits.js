@@ -1533,6 +1533,34 @@ window.imageCredits = {
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:1971_Opel_Kadett_4dr_(36D),_US_model,_front_right.jpg",
     "file": "1971 Opel Kadett 4dr (36D), US model, front right.jpg"
+  },
+  "images/revista/n09-innocenti-mini/hero.jpg": {
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Innocenti_Mini_(Issigonis)_5312188.jpg",
+    "file": "Innocenti Mini (Issigonis) 5312188.jpg"
+  },
+  "images/revista/n09-innocenti-mini/mini-t-florencia.jpg": {
+    "author": "Andrzej Otrębski",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Firenze_Innocenti_Mini_T.jpg",
+    "file": "Firenze Innocenti Mini T.jpg"
+  },
+  "images/revista/n09-innocenti-mini/quadre.jpg": {
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Innocenti_Mini_1001,_dashboard.jpg",
+    "file": "Innocenti Mini 1001, dashboard.jpg"
+  },
+  "images/revista/n09-innocenti-mini/cooper-1300-export.jpg": {
+    "author": "Thomas doerfer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Innocenti_Mini.JPG",
+    "file": "Innocenti Mini.JPG"
   }
 };
 

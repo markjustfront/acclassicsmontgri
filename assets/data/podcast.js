@@ -8,14 +8,14 @@ window.PODCAST = {
   launchDate: "2026-10-12",
   // Disc de la setmana: { month: "Setmana del 12 d'octubre", artist: "", album: "", year: 1975, song: "", cover: "", note: "", carYear: "" } or null
   discDelMes: {
-    month: "Setmana del 30 de novembre",
-    artist: "Bob Dylan",
-    album: "Highway 61 Revisited",
-    year: 1965,
-    song: "Like a Rolling Stone",
+    month: "Setmana del 7 de desembre",
+    artist: "Quincy Jones",
+    album: "The Italian Job (Original Soundtrack)",
+    year: 1969,
+    song: "Getta Bloomin' Move On!",
     cover: "",
-    spotify: "https://open.spotify.com/album/6YabPKtZAjxwyWbuO9p4ZD",
-    note: "El 30 d'agost del 1965, poques setmanes abans que el nostre cotxe de la setmana, l'Opel Kadett B, debutés al Saló de Frankfurt, Bob Dylan publicava Highway 61 Revisited, obert amb «Like a Rolling Stone». I al mateix disc hi ha «From a Buick 6»: Buick, justament, la marca dels concessionaris que van vendre el Kadett als Estats Units."
+    spotify: "https://open.spotify.com/album/3D6klQFLS1FBo29LzHlkZc",
+    note: "El 1969, mentre a Lambrate Innocenti fabricava el nostre cotxe de la setmana, el Mini dels italians, tres Mini Cooper S anglesos fugien per Torí carregats d'or a The Italian Job, al ritme de «Getta Bloomin' Move On!»."
   },
   // Newest first. spotifyEpisode = "https://open.spotify.com/episode/XXXX"
   // Leave spotifyEpisode "" while an episode is not on Spotify yet: no player is shown,
