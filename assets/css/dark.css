@@ -1,0 +1,534 @@
+/* Dark theme for the whole site.
+   To revert: remove this stylesheet, the data-theme="dark" attribute,
+   and the matching anti-flash style / theme-color on each page. */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    background: #12110f;
+    --ink: #0e0d0c;
+    --ink-2: #1a1917;
+    --paper: #12110f;
+    --surface: #1c1b19;
+    --raised: #242320;
+    --line: #3a3936;
+    --line-dark: rgba(232, 228, 220, 0.12);
+    --text: #e8e4dc;
+    --muted: #b4aea4;
+    --gold: #b0aca3;
+    --gold-ink: #c8c4bb;
+    --gold-soft: #c8c4bb;
+    --cream: #e8e4dc;
+    --dark: #0e0d0c;
+    --gold-text: #c8c4bb;
+    --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] body {
+    color: var(--text);
+    background: var(--paper);
+    background-color: var(--paper);
+}
+
+::selection { background: var(--gold); color: var(--ink); }
+:focus-visible { outline-color: var(--gold); }
+
+/* Typography that used --dark / brown ink on paper */
+h1, h2, h3, h4, h5, h6,
+#modelsGrid .card-content h3,
+.credits-list .credit-name,
+.credits-group-title,
+.home-event h3,
+.brand-grid a,
+.weekly-info h3,
+.weekly-prev-title,
+.weekly-teaser h3,
+.month-card-name,
+.teaser-specs li,
+.teaser-link,
+.join-benefit h3,
+.join-steps-title,
+.join-steps strong,
+.join-club .join-btn-secondary,
+.pod-h,
+.rev-card-body h3,
+.rev-crumbs a,
+.rev-header h1,
+.rev-body h2,
+.rev-article h2,
+.rev-pull p,
+.rev-spec dd,
+.rev-disc h2,
+.contact-form-title,
+.contact-field,
+.club-strip-title,
+.club-strip-btn,
+.mag-disc-album,
+.cta-outline,
+.events .filter .btn,
+.events .past-toggle {
+    color: var(--text);
+}
+
+.teaser-link:hover { text-decoration-color: var(--text); }
+.cta:focus-visible,
+.teaser-link:focus-visible { outline-color: var(--gold-ink); }
+
+/* Secondary / muted copy that was brown on cream */
+.rev-dek,
+.rev-crumbs,
+.teaser-desc,
+.join-steps p,
+.join-location,
+.card-content,
+p, li, dt, dd, th, td, label, figcaption, summary {
+    color: var(--text);
+}
+
+.rev-crumbs,
+.rev-dek,
+.join-location,
+.teaser-desc,
+figcaption,
+.img-credit {
+    color: var(--muted);
+}
+
+a { color: var(--gold-ink); }
+a:hover, a:focus-visible { color: var(--cream); }
+
+/* Surfaces that were white or cream */
+.about,
+.card,
+.noticies,
+.modal-content,
+.details-content,
+.credits-list li,
+.home-about-grid p,
+.home-event,
+.brand-grid a,
+.contact-card,
+.weekly-car,
+.weekly-prev a,
+.month-card,
+.coming-soon,
+.join-benefit,
+.pod-disc,
+.pod-ep,
+.rev-card a,
+.rev-specs,
+.search-container input,
+.events .filter .btn,
+table tr,
+.club-strip-btn {
+    background: var(--surface);
+    background-color: var(--surface);
+    color: var(--text);
+}
+
+.events,
+.youtube,
+.home-events,
+.weekly-specs,
+.teaser-specs li,
+.pod-ep-disc,
+summary {
+    background: var(--raised);
+    background-color: var(--raised);
+}
+
+body,
+.about,
+.events,
+.noticies,
+.youtube,
+.home-events {
+    background-color: var(--paper);
+}
+
+.home-events,
+.events,
+.youtube {
+    background: var(--raised);
+}
+
+/* Borders and hairlines that were cream/brown */
+.search-container input,
+.events .filter .btn,
+.brand-grid a,
+.rev-specs,
+.contact-field input,
+.contact-field textarea,
+input, textarea, select,
+table, th, td,
+.club-strip-btn {
+    border-color: var(--line);
+}
+
+input, textarea, select {
+    background: var(--surface);
+    color: var(--text);
+    color-scheme: dark;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--muted);
+    opacity: 1;
+}
+
+/* Search icon: light stroke on dark field */
+.search-container::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23e8e4dc' stroke-width='2.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E");
+}
+.search-container:focus-within::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23c8c4bb' stroke-width='2.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E");
+}
+
+/* Buttons: silver fill, dark label (AA) */
+.btn,
+.cta-primary,
+.pod-disc a.pod-car-btn {
+    background: var(--gold);
+    background-color: var(--gold);
+    color: var(--ink);
+    border-color: var(--gold);
+}
+
+.btn:hover,
+.cta-primary:hover,
+.pod-disc a.pod-car-btn:hover,
+.btn:focus-visible,
+.cta-primary:focus-visible {
+    background: #c4c0b8;
+    background-color: #c4c0b8;
+    border-color: #c4c0b8;
+    color: var(--ink);
+}
+
+.btn-outline,
+.cta-outline,
+.events .past-toggle,
+.join-club .join-btn-secondary {
+    background: transparent;
+    color: var(--text);
+    border-color: var(--gold);
+}
+
+.btn-outline:hover,
+.cta-outline:hover,
+.events .past-toggle:hover,
+.join-club .join-btn-secondary:hover {
+    background: var(--gold);
+    color: var(--ink);
+    border-color: var(--gold);
+}
+
+.events .filter .btn:hover {
+    background: rgba(176, 172, 163, 0.14);
+    color: var(--text);
+    border-color: var(--text);
+}
+
+.events .filter .btn.active {
+    background: var(--ink);
+    color: var(--cream);
+    border-color: var(--ink);
+}
+
+/* Filled dark chips / icons stay dark */
+.modal-header,
+.back-to-top,
+.join-icon,
+.join-btn,
+.home-event-date,
+.weekly-tag,
+.events .badge.exposicio,
+.home-event .badge.exposicio,
+.pod-ep details[open] .pod-ep-chevron {
+    background: var(--ink);
+    color: var(--cream);
+}
+
+.join-btn { color: #fff; }
+.join-btn:hover { background: #2a2926; }
+
+.back-to-top { color: var(--gold); }
+.back-to-top:hover,
+.back-to-top:focus-visible {
+    background: var(--gold);
+    color: var(--ink);
+}
+
+/* Badge text on light chips stays dark for contrast */
+.events .badge.trobada,
+.home-event .badge.trobada,
+.events .badge.rally {
+    color: #1a1a1a;
+}
+.events .badge.done {
+    background: #3a3936;
+    color: var(--muted);
+}
+
+/* Magazine / article first letter and strip controls */
+.rev-body > p:first-of-type::first-letter { color: var(--text); }
+.club-strip-title,
+.club-strip-btn { color: var(--text); }
+.club-strip-btn:hover:not(:disabled),
+.club-strip-btn:focus-visible {
+    background: var(--ink);
+    color: var(--cream);
+    border-color: var(--ink);
+}
+
+/* Nav / footer already sit on dark ink; silver accent */
+.nav-links { border-left-color: rgba(176, 172, 163, 0.4); }
+.footer { border-top-color: var(--gold); }
+.footer .social-btn:hover,
+.footer .social-btn:focus-visible {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--ink);
+}
+
+.home-hero .btn-outline { color: var(--cream); border-color: rgba(232, 228, 220, 0.6); }
+.home-hero .btn-outline:hover {
+    background: var(--cream);
+    color: var(--ink);
+    border-color: var(--cream);
+}
+
+.brand-grid a:hover,
+.brand-grid a:focus-visible {
+    background: var(--ink);
+    color: var(--cream);
+    border-color: var(--ink);
+}
+
+/* Details / accordion */
+details[open] summary {
+    background: var(--gold);
+    color: var(--ink);
+}
+
+table tr:active,
+table tr:hover {
+    background: var(--raised);
+}
+
+/* Modal body tables and JS inline light styles */
+.modal-content,
+.modal-body {
+    background: var(--surface);
+    color: var(--text);
+}
+.modal-header h2 { color: var(--cream); }
+.modal-body [style*="background:#f0e8d8"],
+.modal-body [style*="background: #f0e8d8"],
+.modal-body [style*="background:#f8f6f0"],
+.modal-body [style*="background: #f8f6f0"] {
+    background: var(--raised) !important;
+    color: var(--text);
+}
+.modal-body [style*="border:1px solid #ddd"],
+.modal-body [style*="border: 1px solid #ddd"] {
+    border-color: var(--line) !important;
+}
+[style*="color:#777"],
+[style*="color: #777"],
+[style*="color:#555"],
+[style*="color: #555"] {
+    color: var(--muted) !important;
+}
+#resultsInfo { color: var(--muted) !important; }
+
+/* Contact form leftovers */
+.contact-field input,
+.contact-field textarea {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--line);
+}
+
+/* Revista / podcast leftover cream panels */
+.rev-figure img,
+.rev-card img { background: var(--raised); }
+
+/* Join local token */
+.join-club { --gold-text: var(--gold-ink); }
+.join-secondary a { color: var(--gold-ink); }
+.join-club a:focus-visible { outline-color: var(--gold-ink); }
+
+/* Leaflet map chrome on Esdeveniments */
+.leaflet-container { background: #1a1917; }
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+    background: var(--surface);
+    color: var(--text);
+}
+.leaflet-bar a,
+.leaflet-bar a:hover {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--line);
+}
+.leaflet-control-attribution {
+    background: rgba(18, 17, 15, 0.85);
+    color: var(--muted);
+}
+.leaflet-control-attribution a { color: var(--gold-ink); }
+
+/* Credits / code snippets */
+code, pre {
+    background: var(--raised);
+    color: var(--text);
+}
+
+/* Scrollbar, to avoid a light gutter */
+html { scrollbar-color: #3a3936 #12110f; }
+
+/* Leftover hardcoded brown/grey ink from the light palette */
+.section-intro,
+.coming-soon p,
+.join-location,
+.revista-page .rev-index-intro p,
+.rev-card-body p,
+.rev-article,
+.rev-body,
+.rev-body p,
+.rev-dek,
+.rev-crumbs,
+.rev-byline,
+.rev-figure figcaption,
+.rev-figure .img-credit,
+.rev-disc-meta,
+.rev-spec dt,
+.home-event-meta,
+.home-events-empty,
+.events .card.past h3,
+.events .card.past p,
+.events .card.past .event-link,
+.teaser-specs li span,
+.teaser-desc,
+.join-benefit p,
+.join-steps p,
+.pod-disc-meta,
+.pod-text-link,
+.pod-ep time,
+.pod-ep-blurb,
+.pod-ep-links a,
+.pod-audio-soon,
+.pod-disc a,
+.pod-disc.has-player p:not(.pod-disc-meta),
+.pod-ep-disc-label,
+.pod-ep-disc a,
+.events .past-toggle,
+.events .map-legend,
+.credits-count,
+.contact-card,
+.contact-card p,
+.contact-note,
+.img-credit {
+    color: var(--text);
+}
+
+.section-intro,
+.join-location,
+.revista-page .rev-index-intro p,
+.rev-card-body p,
+.rev-dek,
+.rev-crumbs,
+.rev-byline,
+.rev-figure figcaption,
+.rev-figure .img-credit,
+.rev-disc-meta,
+.home-event-meta,
+.home-events-empty,
+.events .card.past p,
+.teaser-desc,
+.join-benefit p,
+.pod-ep time,
+.pod-ep-blurb,
+.pod-ep-disc-label,
+.pod-disc.has-player p:not(.pod-disc-meta),
+.img-credit,
+.contact-note {
+    color: var(--muted);
+}
+
+.pod-text-link,
+.pod-ep-links a,
+.pod-disc a,
+.pod-ep-disc a,
+.pod-audio-soon,
+.pod-disc-meta,
+.credits-count,
+.events .card.past .event-link,
+.teaser-specs li span,
+.rev-spec dt,
+.rev-crumbs a {
+    color: var(--gold-ink);
+}
+
+.pod-ep-btn.is-disabled {
+    background: var(--raised);
+    color: var(--muted);
+}
+
+.events .past-toggle {
+    color: var(--text);
+    border-color: var(--line);
+}
+
+/* Magazine/weekly feature was a cream gradient; keep it on the dark paper. */
+.mag-feature,
+.home-setmana.mag-feature {
+    background: var(--paper);
+    background-image: none;
+}
+.mag-masthead-title,
+.mag-feature-masthead #mes-title,
+.mag-issue-line,
+.mag-headline,
+.mag-facts li,
+.mag-disc,
+.mag-disc-album,
+.mag-disc-host.mag-disc {
+    color: var(--text);
+}
+.mag-masthead-brand,
+.mag-kicker,
+.mag-facts li span,
+.mag-disc-by,
+.contact-form-note {
+    color: var(--gold-ink);
+}
+.mag-masthead-dek,
+.mag-feature .pod-pair-hook.mag-masthead-dek,
+.mag-dek,
+.contact-form-lead {
+    color: var(--muted);
+}
+.mag-disc,
+.mag-disc-host.mag-disc,
+.mag-feature-aside .mag-disc,
+.contact-form {
+    background: var(--surface);
+    border-color: var(--line);
+}
+.mag-facts,
+.mag-facts li {
+    border-color: var(--line);
+}
+.contact-field input:focus,
+.contact-field textarea:focus {
+    background: var(--raised);
+    border-color: var(--gold);
+    outline-color: rgba(176, 172, 163, 0.45);
+}
+.events .card.past {
+    background: var(--raised);
+    border-left-color: #6e6963;
+}
+.events .card.past h3 { color: var(--text); }
+.events .card.past p { color: var(--muted); }
