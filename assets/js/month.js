@@ -15,6 +15,7 @@
         'assets/data/cars/peugeot/404.js',     // 16 de novembre 2026
         'assets/data/cars/renault/R18.js',     // 23 de novembre 2026
         'assets/data/cars/opel/kadett-b.js',   // 30 de novembre 2026
+        'assets/data/cars/innocenti/mini.js',  // 7 de desembre 2026
     ];
     const SEED = 20261012;
     const MONTHS = ['gener', 'febrer', 'març', 'abril', 'maig', 'juny', 'juliol', 'agost', 'setembre', 'octubre', 'novembre', 'desembre'];
