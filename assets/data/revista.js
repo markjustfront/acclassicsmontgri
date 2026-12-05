@@ -3,6 +3,19 @@
 // afegeix-hi una entrada en aquest array (la més nova, a dalt) i les fotos a images/revista/<id>/.
 window.revistaIndex = [
   {
+    id: 'n09-innocenti-mini',
+    num: 9,
+    title: 'Innocenti Mini: l’anglès que va aprendre a parlar milanès',
+    standfirst: 'Va néixer a Lambrate el 1965 per esquivar els aranzels italians i va acabar fent quedar malament l’original: més ben acabat, més ben equipat i, amb el Cooper 1300, l’últim Cooper que es podia comprar nou.',
+    date: '2026-12-07',
+    dateLabel: 'Setmana del 7 de desembre de 2026',
+    car: 'Innocenti Mini',
+    carId: 167,
+    carFile: 'assets/data/cars/innocenti/mini.js',
+    hero: 'images/revista/n09-innocenti-mini/hero.jpg',
+    dataFile: 'assets/data/revista/n09-innocenti-mini.js'
+  },
+  {
     id: 'n08-opel-kadett-b',
     num: 8,
     title: 'Opel Kadett B: el petit de Bochum que va posar mig món sobre rodes',
