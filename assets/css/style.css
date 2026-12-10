@@ -2373,3 +2373,85 @@ html[data-freeze].is-loader-draw.is-loading .loader-ring { animation-delay: calc
 @media (max-width: 279px) {
     .logo.logo-lockup { height: 46px; width: auto; }
 }
+
+/* ---------- Arxiu (antiga pàgina Enllaços) ---------- */
+.arxiu-toc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 1000px;
+    margin: 0 auto 20px;
+}
+.arxiu-toc a {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid var(--gold);
+    border-radius: 50px;
+    color: var(--dark);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background 0.2s, color 0.2s;
+}
+.arxiu-toc a:hover, .arxiu-toc a:focus-visible {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: var(--gold);
+    outline: none;
+}
+.arxiu-section { margin-top: 56px; scroll-margin-top: 100px; }
+.arxiu-section-title {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 28px;
+}
+.arxiu-section-title::after {
+    content: "";
+    flex: 1 1 auto;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.6;
+}
+.arxiu-card { display: flex; flex-direction: column; cursor: default; }
+.arxiu-card .card-content { flex: 1; display: flex; flex-direction: column; }
+.arxiu-card .card-content .btn { margin-top: auto !important; align-self: flex-start; }
+.arxiu-tile {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--dark);
+    position: relative;
+    overflow: hidden;
+}
+.arxiu-tile::before, .arxiu-tile::after {
+    content: "";
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.55;
+}
+.arxiu-tile::before { top: 22px; }
+.arxiu-tile::after { bottom: 22px; }
+.arxiu-tile span {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+    padding: 0 16px;
+    text-align: center;
+    word-break: break-word;
+}
+@media (max-width: 768px) {
+    .arxiu-section { margin-top: 40px; }
+    .arxiu-section-title { font-size: 1.6rem; }
+    .arxiu-tile { height: 120px; }
+    .arxiu-tile span { font-size: 1.35rem; }
+}
