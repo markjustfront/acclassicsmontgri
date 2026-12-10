@@ -2363,3 +2363,13 @@ html[data-freeze].is-loader-draw.is-loading .loader-ring { animation-delay: calc
     .loader, html.is-loading .loader { display: none !important; }
     html.is-loading { overflow: auto; }
 }
+
+/* Header: wide lockup (donkey disc + two-line wordmark); on very narrow screens the disc mark alone */
+.logo-link picture { display: block; line-height: 0; }
+.logo.logo-lockup { height: 52px; width: auto; max-width: none; display: block; }
+@media (max-width: 768px) {
+    .logo.logo-lockup { height: 44px; width: auto; }
+}
+@media (max-width: 319px) {
+    .logo.logo-lockup { height: 46px; width: 46px; }
+}

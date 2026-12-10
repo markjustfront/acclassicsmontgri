@@ -120,7 +120,10 @@
     <nav>
     <div class="nav-container">
         <a href="./" class="logo-link">
-            <img src="images/logo-mark-52.png" srcset="images/logo-mark-46.png 46w, images/logo-mark-52.png 52w, images/logo-mark-92.png 92w, images/logo-mark-104.png 104w, images/logo-mark-138.png 138w, images/logo-mark-156.png 156w" sizes="(max-width: 768px) 46px, 52px" alt="AC Classics Montgrí" class="logo" width="52" height="52">
+            <picture>
+                <source media="(max-width: 319px)" srcset="images/logo-mark-46.png 1x, images/logo-mark-92.png 2x, images/logo-mark-138.png 3x" width="46" height="46">
+                <img src="images/logo-lockup.svg" alt="AC Classics Montgrí" class="logo logo-lockup" width="261" height="52" decoding="async">
+            </picture>
         </a>
 
         <button class="hamburger" id="hamburger" aria-label="Menu">
