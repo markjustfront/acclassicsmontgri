@@ -2455,3 +2455,11 @@ html[data-freeze].is-loader-draw.is-loading .loader-ring { animation-delay: calc
     .arxiu-tile { height: 120px; }
     .arxiu-tile span { font-size: 1.35rem; }
 }
+
+/* Taller header (test): 80px desktop / 64px mobile, rect logo 64px / 50px, vertically centred */
+:root { --nav-h: 80px; }
+.logo.logo-lockup { height: 64px; }
+@media (max-width: 768px) {
+    :root { --nav-h: 64px; }
+    .logo.logo-lockup { height: 50px; }
+}
