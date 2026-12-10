@@ -2364,12 +2364,12 @@ html[data-freeze].is-loader-draw.is-loading .loader-ring { animation-delay: calc
     html.is-loading { overflow: auto; }
 }
 
-/* Header: wide lockup (donkey disc + two-line wordmark); on very narrow screens the disc mark alone */
+/* Header: rectangular logo (AC CLASSICS / MONTGRI + gold donkey); on very narrow screens the gold donkey alone */
 .logo-link picture { display: block; line-height: 0; }
 .logo.logo-lockup { height: 52px; width: auto; max-width: none; display: block; }
 @media (max-width: 768px) {
     .logo.logo-lockup { height: 44px; width: auto; }
 }
-@media (max-width: 319px) {
-    .logo.logo-lockup { height: 46px; width: 46px; }
+@media (max-width: 279px) {
+    .logo.logo-lockup { height: 46px; width: auto; }
 }
