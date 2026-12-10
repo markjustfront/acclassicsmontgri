@@ -2315,3 +2315,51 @@ html, body { overflow-x: clip; }
     .consent-banner { flex-direction: column; align-items: stretch; bottom: 12px; }
     .consent-actions { justify-content: flex-end; }
 }
+
+/* Footer: the full ring logo is used here, a little larger so the lettering stays readable */
+.footer-logo { width: 72px; height: 72px; }
+
+/* ── Page loader ──────────────────────────────────────────────
+   First page of a visit only (see the boot script in <head> and
+   assets/js/loader.js). The lettered ring turns slowly around the
+   gold disc, the donkey stays still. Same structure as the MAGU loader.
+   The critical part (overlay colour and visibility) is also inlined in
+   each page's <head>. Off for prefers-reduced-motion. */
+html.is-loading { overflow: hidden; }
+.loader { pointer-events: none; transition: opacity .3s ease, visibility .3s ease; }
+html.is-loading .loader { pointer-events: auto; }
+html.is-loading.is-loader-out .loader { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader-stage { position: relative; width: min(240px, 62vw); aspect-ratio: 1 / 1; }
+.loader-ring, .loader-disc, .loader-draw { position: absolute; display: block; }
+.loader-ring { inset: 0; width: 100%; height: 100%; opacity: 0; transform-origin: 50% 50%; will-change: transform; }
+.loader-disc { left: 50%; top: 50.1%; width: 55.12%; height: 55.12%; opacity: 0; transform: translate(-50%, -50%) scale(.94); }
+.loader-draw { display: none; left: 50%; top: 50.1%; width: 55.12%; height: 55.12%; transform: translate(-50%, -50%) rotate(-90deg); overflow: visible; }
+.loader-draw circle { fill: none; stroke: #A88953; stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+
+html.is-loading .loader-ring { animation: loader-ring-in .4s ease-out .1s forwards, loader-spin 5s linear infinite; }
+html.is-loading .loader-disc { animation: loader-disc-in .4s ease-out forwards; }
+
+/* Alternative (?loader=draw): the gold circle draws itself, then the donkey disc fades in, then the ring. */
+html.is-loader-draw .loader-draw { display: block; }
+html.is-loader-draw.is-loading .loader-draw circle { animation: loader-draw-circle .5s cubic-bezier(.4, 0, .2, 1) forwards, loader-draw-out .2s ease-out .55s forwards; }
+html.is-loader-draw.is-loading .loader-disc { animation: loader-disc-in .35s ease-out .5s forwards; }
+html.is-loader-draw.is-loading .loader-ring { animation: loader-ring-in .35s ease-out .75s forwards, loader-spin 5s linear .75s infinite; }
+
+@keyframes loader-spin { to { transform: rotate(360deg); } }
+@keyframes loader-ring-in { to { opacity: 1; } }
+@keyframes loader-disc-in { to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+@keyframes loader-draw-circle { to { stroke-dashoffset: 0; } }
+@keyframes loader-draw-out { to { opacity: 0; } }
+
+/* Freeze a frame for screenshots (?freeze=0.3). --freeze is a negative time set by the boot script. */
+html[data-freeze] .loader, html[data-freeze].is-loading .loader { opacity: 1 !important; visibility: visible !important; transition: none !important; }
+html[data-freeze].is-loading .loader-ring { animation-play-state: paused !important; animation-delay: var(--freeze, 0s), var(--freeze, 0s) !important; }
+html[data-freeze].is-loading .loader-disc { animation-play-state: paused !important; animation-delay: calc(var(--freeze, 0s) + var(--dd, 0s)) !important; }
+html[data-freeze].is-loader-draw.is-loading .loader-disc { --dd: .5s; }
+html[data-freeze].is-loading .loader-draw circle { animation-play-state: paused !important; animation-delay: var(--freeze, 0s), calc(var(--freeze, 0s) + .55s) !important; }
+html[data-freeze].is-loader-draw.is-loading .loader-ring { animation-delay: calc(var(--freeze, 0s) + .75s), calc(var(--freeze, 0s) + .75s) !important; }
+
+@media (prefers-reduced-motion: reduce) {
+    .loader, html.is-loading .loader { display: none !important; }
+    html.is-loading { overflow: auto; }
+}

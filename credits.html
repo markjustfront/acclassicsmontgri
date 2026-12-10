@@ -16,16 +16,27 @@
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="assets/css/style.css">
+    <style id="loader-critical">html.is-loading{background:#1F1813}.loader{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#1F1813;opacity:0;visibility:hidden}html.is-loading .loader{opacity:1;visibility:visible}</style>
+    <script>/* Logo loader boot: first page of a visit only. Keep in sync with assets/js/loader.js */
+(function(){try{var h=document.documentElement,q=location.search,m=/(?:\?|&)loader=(0|1|draw)(?:&|$)/.exec(q),v=m&&m[1],f=/(?:\?|&)freeze=([0-9]*\.?[0-9]+)(?:&|$)/.exec(q);if(v==='0'||matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(v==='draw')h.classList.add('is-loader-draw');if(f){h.classList.add('is-loading');h.setAttribute('data-freeze',f[1]);h.style.setProperty('--freeze','-'+f[1]+'s');return}if(!v&&sessionStorage.getItem('acc-loader')==='1')return;h.classList.add('is-loading');window.__accLT=setTimeout(function(){h.classList.add('is-loader-out');setTimeout(function(){h.classList.remove('is-loading','is-loader-out')},300)},2200)}catch(e){}})();</script>
+    <script src="assets/js/loader.js" defer></script>
 
     <script src="assets/js/consent.js" defer></script>
 </head>
 
 <body>
+    <div id="loader" class="loader" aria-hidden="true">
+        <div class="loader-stage">
+            <img class="loader-ring" src="images/loader-ring.webp" alt="" width="240" height="240" decoding="async" fetchpriority="high">
+            <img class="loader-disc" src="images/logo-mark.svg" alt="" width="132" height="132" decoding="async">
+            <svg class="loader-draw" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="49.5" pathLength="100"/></svg>
+        </div>
+    </div>
 
     <nav>
     <div class="nav-container">
         <a href="./" class="logo-link">
-            <img src="images/logo.png" srcset="images/logo-112.png 112w, images/logo-224.png 224w, images/logo.png 500w" sizes="(max-width: 768px) 46px, 52px" alt="AC Classics Montgrí" class="logo" width="52" height="52">
+            <img src="images/logo-mark-52.png" srcset="images/logo-mark-46.png 46w, images/logo-mark-52.png 52w, images/logo-mark-92.png 92w, images/logo-mark-104.png 104w, images/logo-mark-138.png 138w, images/logo-mark-156.png 156w" sizes="(max-width: 768px) 46px, 52px" alt="AC Classics Montgrí" class="logo" width="52" height="52">
         </a>
 
         <button class="hamburger" id="hamburger" aria-label="Menu">
@@ -123,7 +134,7 @@
     <div class="footer-inner">
         <div class="footer-col footer-brand">
             <a href="./" class="footer-logo-link">
-                <img src="images/logo.png" srcset="images/logo-112.png 112w, images/logo-224.png 224w, images/logo.png 500w" sizes="56px" alt="AC Classics Montgrí" class="footer-logo" width="56" height="56" loading="lazy" decoding="async">
+                <img src="images/logo-72.png" srcset="images/logo-72.png 1x, images/logo-144.png 2x, images/logo-216.png 3x" alt="AC Classics Montgrí" class="footer-logo" width="72" height="72" loading="lazy" decoding="async">
                 <span class="footer-title">AC Classics Montgrí</span>
             </a>
             <p class="footer-tagline">Fet amb passió pels cotxes clàssics europeus</p>
