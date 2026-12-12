@@ -2565,5 +2565,5 @@ h1.mag-masthead-brand {
 .rim-card .rim-credit { padding: 6px 0 0; font-size: 0.68rem; }
 @media (max-width: 420px) {
   .rim-row { grid-template-columns: 92px 1fr; gap: 12px; }
-  .rim-specs > div { grid-template-columns: 68px 1fr; }
+  .rim-specs > div { grid-template-columns: 84px 1fr; }  /* caben etiquetes llargues com «Construcció» */
 }
