@@ -1,22 +1,16 @@
-// Llanta de la setmana (Revolucions).
-// Per canviar la llanta cada setmana: substitueix les dades de sota (nom, foto, models, mides...)
-// i la imatge a images/revolucions/. Posa window.LLANTA_SETMANA = null per amagar la secció.
 window.LLANTA_SETMANA = {
-  week: "Setmana del 7 de desembre",
-  name: "BMW Styling 10",
-  design: "Estrella de 6 radis",
-  image: "images/revolucions/llanta-bmw-styling-10.webp",
-  alt: "Llanta BMW Styling 10, d'aliatge platejat amb sis radis en estrella i tapaboques BMW",
-  // Només dades verificades (Bimmer Catalog, BMW OEM Wheel Styles, RealOEM, BMW-Treff).
-  // Cada fila: [etiqueta, valor]. Treu una fila si no es pot verificar.
+  week: "Setmana del 14 de desembre",
+  name: "Porsche Fuchs",
+  design: "Cinc radis en forma de trèvol",
+  image: "images/revolucions/llanta-porsche-fuchs.webp",
+  alt: "Llanta Porsche Fuchs d'un 911 blau: cinc radis platejats sobre fons negre, vora polida i escut de Porsche al centre",
   specs: [
-    ["Models", "E30 · E32 · E34 ·\nE36 · E39 · E46"],
-    ["Mides", "15″, 16″ i 17″"],
-    ["Amplades", "6J a 9J"],
-    ["ET", "20 a 47"],
-    ["Cargols", "5×120 · E30: 4×100"],
-    ["Acabat", "Platejat"]
+    ["Fabricant", "Otto Fuchs KG"],
+    ["Època", "Des de 1966"],
+    ["Models", "Porsche 911 · 914"],
+    ["Mida original", "4,5J × 15″"],
+    ["Construcció", "Alumini forjat d'una peça"]
   ],
-  note: "La llanta d'estrella de sis radis que BMW va muntar en sis carrosseries diferents, de l'E30 a l'E46.",
-  credit: "via @bimmercatalog"
+  note: "La primera llanta forjada d'una peça muntada en un cotxe de sèrie, estrenada amb el Porsche 911 S.",
+  credit: "Foto: Rick W. Dryve · CC BY 2.0 · Wikimedia Commons"
 };

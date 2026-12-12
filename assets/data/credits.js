@@ -1596,6 +1596,13 @@ window.imageCredits = {
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Heidelberg_Historic_2015_-_Mercedes_Benz_220_S_1958_und_Triumph_TR3A_1961_2015-07-11_15-45-07.JPG",
     "file": "Heidelberg Historic 2015 - Mercedes Benz 220 S 1958 und Triumph TR3A 1961 2015-07-11 15-45-07.JPG"
+  },
+  "images/revolucions/llanta-porsche-fuchs.webp": {
+    "author": "Rick W. Dryve",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_-_Fuchs-Felge_(10543921465).jpg",
+    "file": "Porsche 911 - Fuchs-Felge (10543921465).jpg"
   }
 };
 
