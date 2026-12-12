@@ -2487,3 +2487,6 @@ h1.mag-masthead-brand {
   .rev-poster.home-setmana.mag-feature { padding-top: calc(var(--nav-h, 70px) + 28px); }
   .radio-page.rev-after-poster { padding-top: 36px; }
 }
+.rev-rim { max-width: 520px; margin: 8px 0 40px; }
+.rev-rim:empty { display: none; }
+#podDisc { scroll-margin-top: 110px; }
