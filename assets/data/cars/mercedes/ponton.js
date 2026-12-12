@@ -7,7 +7,7 @@ window.carData.push(
         model: "Ponton (W120 / W121 / W180)",
         years: "1953-1962",
         description: "La primera berlina Mercedes-Benz de carrosseria autoportant de la postguerra, coneguda com a 'Ponton' per la seva carrosseria llisa amb les aletes integrades. Va tenir versions de quatre cilindres de gasolina i dièsel (180/190) i de sis cilindres (220).",
-        image: "images/cars/mercedes/ponton-main.jpg",
+        image: "images/revista/n10-mercedes-ponton/hero.jpg",
         destacat: false,
 
         generalCharacteristics: `
