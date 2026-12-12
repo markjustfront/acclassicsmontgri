@@ -1442,6 +1442,7 @@ a.contact-card:hover { transform: translateY(-3px); }
 }
 .mag-feature-car,
 .mag-feature-car #monthTeaser,
+.mag-feature-car .month-teaser,
 .mag-feature-spread .mag-car {
   display: contents !important;
 }
@@ -2464,4 +2465,25 @@ html[data-freeze].is-loader-draw.is-loading .loader-ring { animation-delay: calc
 @media (max-width: 768px) {
     :root { --nav-h: 70px; }
     .logo.logo-lockup { height: 44px; }
+}
+
+/* ---------- Revolucions: poster header reused from Inici (#cotxe-mes) ---------- */
+h1.mag-masthead-brand {
+  font-family: var(--font-ui, inherit);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #7a6136;
+  line-height: 1.4;
+}
+.rev-poster.home-setmana.mag-feature {
+  padding-top: calc(var(--nav-h, 82px) + 40px);
+}
+.rev-poster .mag-masthead-title { margin-bottom: 0; }
+.radio-page.rev-after-poster { padding-top: 48px; }
+.rev-pod-title { margin-top: 0; }
+@media (max-width: 900px) {
+  .rev-poster.home-setmana.mag-feature { padding-top: calc(var(--nav-h, 70px) + 28px); }
+  .radio-page.rev-after-poster { padding-top: 36px; }
 }

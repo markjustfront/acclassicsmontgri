@@ -199,9 +199,12 @@
     }
 
     // Fill #monthTeaser wherever it appears (index.html and radio.html)
-    const teaser = document.getElementById('monthTeaser');
-    if (teaser) {
+    // Every .month-teaser host (and #monthTeaser) gets the same teaser: the Inici poster,
+    // and the Revolucions poster header + the pair below it.
+    const teasers = Array.from(new Set([document.getElementById('monthTeaser'), ...document.querySelectorAll('.month-teaser')].filter(Boolean)));
+    if (teasers.length) {
         window.getCarsOfWeek(1).then(([m]) => {
+          teasers.forEach(teaser => {
             if (!m) {
                 const wrap = teaser.closest('section, .radio-weekly, .pod-pair') || teaser;
                 wrap.hidden = true;
@@ -231,6 +234,7 @@
                     actions.insertBefore(a, actions.firstChild);
                 }
             }
+          });
         });
     }
 

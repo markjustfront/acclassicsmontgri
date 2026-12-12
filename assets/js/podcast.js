@@ -175,6 +175,8 @@
     '</div>' +
     (facts ? '<ul class="mag-facts">' + facts + '</ul>' : '') +
     (d.note ? '<p class="mag-dek">' + esc(d.note) + '</p>' : '') +
-    '<a class="cta cta-outline cta-sm" href="revolucions#podDisc"><span>Escolta a Revolucions</span></a>' +
+    (document.getElementById('podDisc')
+      ? '<a class="cta cta-outline cta-sm" href="#podDisc"><span>Escolta el disc</span></a>'
+      : '<a class="cta cta-outline cta-sm" href="revolucions#podDisc"><span>Escolta a Revolucions</span></a>') +
   '</div>';
 })();

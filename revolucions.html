@@ -34,8 +34,29 @@
     </div>
 
     <main>
-    <section id="radio" class="radio-page" style="padding-top: 120px;">
-        <h2>Revolucions</h2>
+    <!-- Poster header: same Revolucions poster as on Inici (#cotxe-mes), filled by the same code in month.js / podcast.js -->
+    <section id="cotxe-mes" class="home-weekly home-setmana mag-feature rev-poster" aria-labelledby="rev-title">
+        <div class="mag-feature-inner">
+            <div class="mag-feature-masthead">
+                <h1 id="rev-title" class="mag-masthead-brand">Revolucions</h1>
+                <p id="mes-title" class="mag-masthead-title mag-issue-line">Setmana</p>
+                <p class="mag-masthead-dek">Un clàssic i un vinil que fan parella. El mateix per a tothom durant tota la setmana.</p>
+            </div>
+            <div class="mag-feature-stage">
+                <div class="mag-feature-spread">
+                    <article class="mag-feature-car" aria-label="Cotxe de la setmana">
+                        <div id="monthTeaser" class="month-teaser"></div>
+                    </article>
+                    <aside class="mag-feature-aside" aria-label="Disc de la setmana">
+                        <div id="homeDisc"></div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="radio" class="radio-page rev-after-poster">
+        <h2 class="rev-pod-title" id="rev-pod-title">El pòdcast</h2>
         <p class="section-intro">El pòdcast del club sobre vinils i música de tota la vida. Perquè les revolucions del motor i les dels discos van de la mà: un bon disc, la carretera de la Costa Brava i un clàssic d’època.</p>
 
         <div class="pod-subs" id="podSubs"></div>
@@ -59,7 +80,7 @@
             <div class="mag-feature-stage mag-pair-stage">
                 <div class="mag-feature-spread">
                     <div class="radio-weekly home-weekly mag-feature-car" id="radio-cotxe" aria-label="Cotxe de la setmana">
-                        <div id="monthTeaser"></div>
+                        <div class="month-teaser"></div>
                     </div>
                     <aside class="mag-feature-aside">
                         <div class="pod-disc mag-disc-host" id="podDisc" aria-label="Disc de la setmana">
