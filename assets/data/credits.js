@@ -1561,6 +1561,41 @@ window.imageCredits = {
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Innocenti_Mini.JPG",
     "file": "Innocenti Mini.JPG"
+  },
+  "images/revista/n10-mercedes-ponton/hero.jpg": {
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_190_Sachs_Franken_Classic_2018_P5200836.jpg",
+    "file": "Mercedes 190 Sachs Franken Classic 2018 P5200836.jpg"
+  },
+  "images/revista/n10-mercedes-ponton/taxi.jpg": {
+    "author": "Falkmart",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Taxi_Oldtimer-Tag_im_Bahnhof_Herscheid-Hüinghausen.JPG",
+    "file": "Mercedes-Benz Taxi Oldtimer-Tag im Bahnhof Herscheid-Hüinghausen.JPG"
+  },
+  "images/revista/n10-mercedes-ponton/quadre.jpg": {
+    "author": "Oxfordian Kissuth",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_190_D.jpg",
+    "file": "Mercedes Benz 190 D.jpg"
+  },
+  "images/revista/n10-mercedes-ponton/180-groc.jpg": {
+    "author": "Jeremy from Sydney, Australia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1953_Mercedes-Benz_180_(W_120)_sedan_(29009920876).jpg",
+    "file": "1953 Mercedes-Benz 180 (W 120) sedan (29009920876).jpg"
+  },
+  "images/revista/n10-mercedes-ponton/220s-carretera.jpg": {
+    "author": "Radosław Drożdżewski (Zwiadowca21)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heidelberg_Historic_2015_-_Mercedes_Benz_220_S_1958_und_Triumph_TR3A_1961_2015-07-11_15-45-07.JPG",
+    "file": "Heidelberg Historic 2015 - Mercedes Benz 220 S 1958 und Triumph TR3A 1961 2015-07-11 15-45-07.JPG"
   }
 };
 

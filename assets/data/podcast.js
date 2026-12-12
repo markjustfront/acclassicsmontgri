@@ -8,14 +8,14 @@ window.PODCAST = {
   launchDate: "2026-10-12",
   // Disc de la setmana: { month: "Setmana del 12 d'octubre", artist: "", album: "", year: 1975, song: "", cover: "", note: "", carYear: "" } or null
   discDelMes: {
-    month: "Setmana del 7 de desembre",
-    artist: "Quincy Jones",
-    album: "The Italian Job (Original Soundtrack)",
-    year: 1969,
-    song: "Getta Bloomin' Move On!",
+    month: "Setmana del 14 de desembre",
+    artist: "Elvis Presley",
+    album: "G.I. Blues",
+    year: 1960,
+    song: "Wooden Heart",
     cover: "",
-    spotify: "https://open.spotify.com/album/3D6klQFLS1FBo29LzHlkZc",
-    note: "El 1969, mentre a Lambrate Innocenti fabricava el nostre cotxe de la setmana, el Mini dels italians, tres Mini Cooper S anglesos fugien per Torí carregats d'or a The Italian Job, al ritme de «Getta Bloomin' Move On!»."
+    spotify: "https://open.spotify.com/album/1TqAYM0PTj6TDdzTcY8VGT",
+    note: "El desembre del 1958, mentre feia el servei militar a Alemanya, Elvis Presley va comprar a Frankfurt un Mercedes 180 negre, un Ponton com el nostre cotxe de la setmana, per al seu pare. De tornada, el 1960 va gravar «Wooden Heart», cantada en part en alemany sobre «Muss i denn», una cançó popular de Württemberg, la terra de Mercedes."
   },
   // Newest first. spotifyEpisode = "https://open.spotify.com/episode/XXXX"
   // Leave spotifyEpisode "" while an episode is not on Spotify yet: no player is shown,
