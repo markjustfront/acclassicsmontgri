@@ -3,6 +3,19 @@
 // afegeix-hi una entrada en aquest array (la més nova, a dalt) i les fotos a images/revista/<id>/.
 window.revistaIndex = [
   {
+    id: 'n10-mercedes-ponton',
+    num: 10,
+    title: 'Mercedes-Benz Ponton: la berlina que va jubilar les aletes',
+    standfirst: 'El setembre del 1953, Mercedes va guardar els guardafangs dels anys trenta i va estrenar la seva primera carrosseria autoportant. En va sortir una família de berlines que va fer de taxi, de cotxe de luxe i fins i tot de regal d’Elvis.',
+    date: '2026-12-14',
+    dateLabel: 'Setmana del 14 de desembre de 2026',
+    car: 'Mercedes-Benz Ponton',
+    carId: 80,
+    carFile: 'assets/data/cars/mercedes/ponton.js',
+    hero: 'images/revista/n10-mercedes-ponton/hero.jpg',
+    dataFile: 'assets/data/revista/n10-mercedes-ponton.js'
+  },
+  {
     id: 'n09-innocenti-mini',
     num: 9,
     title: 'Innocenti Mini: l’anglès que va aprendre a parlar milanès',

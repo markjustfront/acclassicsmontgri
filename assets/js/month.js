@@ -16,6 +16,7 @@
         'assets/data/cars/renault/R18.js',     // 23 de novembre 2026
         'assets/data/cars/opel/kadett-b.js',   // 30 de novembre 2026
         'assets/data/cars/innocenti/mini.js',  // 7 de desembre 2026
+        'assets/data/cars/mercedes/ponton.js', // 14 de desembre 2026
     ];
     const SEED = 20261012;
     const MONTHS = ['gener', 'febrer', 'març', 'abril', 'maig', 'juny', 'juliol', 'agost', 'setembre', 'octubre', 'novembre', 'desembre'];
@@ -30,8 +31,9 @@
     }
     // Weeks switched early on request (date in Madrid -> show the following week's car). 14-15 Nov 2026: Peugeot 404 from Saturday.
     // 21-22 Nov 2026: Renault 18 (Revolucions Nº 07) from Saturday. 28-29 Nov 2026: Opel Kadett B (Revolucions Nº 08) from Saturday.
-    // 5-6 Dec 2026: Innocenti Mini (Revolucions Nº 09) from Saturday. Months are 0-based here (10 = November, 11 = December).
-    const EARLY = ['2026-10-14', '2026-10-15', '2026-10-21', '2026-10-22', '2026-10-28', '2026-10-29', '2026-11-5', '2026-11-6'];
+    // 5-6 Dec 2026: Innocenti Mini (Revolucions Nº 09) from Saturday. 12-13 Dec 2026: Mercedes-Benz Ponton (Revolucions Nº 10) from Saturday.
+    // Months are 0-based here (10 = November, 11 = December).
+    const EARLY = ['2026-10-14', '2026-10-15', '2026-10-21', '2026-10-22', '2026-10-28', '2026-10-29', '2026-11-5', '2026-11-6', '2026-11-12', '2026-11-13'];
     const weekIndex = d => {
         const early = EARLY.includes(`${d.year}-${d.month}-${d.day}`) ? 2 : 0;
         return Math.floor((Date.UTC(d.year, d.month, d.day + early) - START) / WEEK);
