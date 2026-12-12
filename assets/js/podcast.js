@@ -108,7 +108,9 @@
   }
 
   var d = P.discDelMes, box = document.getElementById('podDisc');
-  if (box && d) {
+  // Only the old standalone disc host (.pod-disc) is filled here; on Revolucions #podDisc is just
+  // the anchor on the poster disc panel (#homeDisc), filled by the home-disc code below.
+  if (box && d && box.classList.contains('pod-disc')) {
     var paired = !!document.getElementById('radio-cotxe');
     if (paired) {
       var spotifyCta = d.spotify
@@ -175,6 +177,10 @@
     '</div>' +
     (facts ? '<ul class="mag-facts">' + facts + '</ul>' : '') +
     (d.note ? '<p class="mag-dek">' + esc(d.note) + '</p>' : '') +
-    '<a class="cta cta-outline cta-sm" href="revolucions#podDisc"><span>Escolta a Revolucions</span></a>' +
+    (document.getElementById('rev-title')
+      ? (d.spotify
+          ? '<a class="cta cta-outline cta-sm" href="' + esc(d.spotify) + '" target="_blank" rel="noopener"><span>Escolta el disc</span><span class="sr-only"> (s\u2019obre en una pestanya nova)</span></a>'
+          : '<a class="cta cta-outline cta-sm" href="#podEpTitle"><span>Veure episodis</span></a>')
+      : '<a class="cta cta-outline cta-sm" href="revolucions#podDisc"><span>Escolta a Revolucions</span></a>') +
   '</div>';
 })();
