@@ -3,6 +3,19 @@
 // afegeix-hi una entrada en aquest array (la més nova, a dalt) i les fotos a images/revista/<id>/.
 window.revistaIndex = [
   {
+    id: 'n11-vw-golf-mk2',
+    num: 11,
+    title: "Volkswagen Golf Mk2: el compacte que es va fer gran sense perdre la gràcia",
+    standfirst: "El setembre del 1983, a Frankfurt, Volkswagen va presentar la segona generació del Golf: més llarga, més ample i més seriosa. En va fabricar uns 6,3 milions i, pel camí, el va convertir en un GTI de setze vàlvules i fins i tot en un 4x4 amb compressor.",
+    date: '2026-12-21',
+    dateLabel: 'Setmana del 21 de desembre de 2026',
+    car: 'Volkswagen Golf Mk2',
+    carId: 123,
+    carFile: 'assets/data/cars/volkswagen/golf-mk2.js',
+    hero: 'images/revista/n11-vw-golf-mk2/hero.jpg',
+    dataFile: 'assets/data/revista/n11-vw-golf-mk2.js'
+  },
+  {
     id: 'n10-mercedes-ponton',
     num: 10,
     title: 'Mercedes-Benz Ponton: la berlina que va jubilar les aletes',

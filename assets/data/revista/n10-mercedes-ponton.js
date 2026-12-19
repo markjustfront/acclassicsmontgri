@@ -9,7 +9,7 @@ window.revistaArticle = {
   "byline": "Revolucions · Nº 10 · Setmana del 14 de desembre de 2026",
   "hero": {
     "src": "images/revista/n10-mercedes-ponton/hero.jpg",
-    "alt": "Mercedes-Benz Ponton negre amb el sostre de lona obert, circulant per una carretera vorejada d’arbres",
+    "alt": "Mercedes-Benz Ponton negre amb sostre de lona, circulant per una carretera vorejada d'arbres",
     "width": 1600,
     "height": 824
   },
