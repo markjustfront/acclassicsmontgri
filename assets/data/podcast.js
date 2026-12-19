@@ -8,14 +8,14 @@ window.PODCAST = {
   launchDate: "2026-10-12",
   // Disc de la setmana: { month: "Setmana del 12 d'octubre", artist: "", album: "", year: 1975, song: "", cover: "", note: "", carYear: "" } or null
   discDelMes: {
-    month: "Setmana del 14 de desembre",
-    artist: "Elvis Presley",
-    album: "G.I. Blues",
-    year: 1960,
-    song: "Wooden Heart",
+    month: "Setmana del 21 de desembre",
+    artist: "Nena",
+    album: "Nena",
+    year: 1983,
+    song: "99 Luftballons",
     cover: "",
-    spotify: "https://open.spotify.com/album/1TqAYM0PTj6TDdzTcY8VGT",
-    note: "El desembre del 1958, mentre feia el servei militar a Alemanya, Elvis Presley va comprar a Frankfurt un Mercedes 180 negre, un Ponton com el nostre cotxe de la setmana, per al seu pare. De tornada, el 1960 va gravar «Wooden Heart», cantada en part en alemany sobre «Muss i denn», una cançó popular de Württemberg, la terra de Mercedes."
+    spotify: "https://open.spotify.com/album/2z3nr2MVyZZND4yJ7Ou0Ld",
+    note: "El gener del 1983 Nena publicava el seu primer disc, amb «99 Luftballons»; el setembre, Volkswagen presentava a Frankfurt el Golf Mk2, el nostre cotxe de la setmana. Dues icones de l'Alemanya Occidental del mateix any que van conquerir el món."
   },
   // Newest first. spotifyEpisode = "https://open.spotify.com/episode/XXXX"
   // Leave spotifyEpisode "" while an episode is not on Spotify yet: no player is shown,

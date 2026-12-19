@@ -1603,6 +1603,48 @@ window.imageCredits = {
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_-_Fuchs-Felge_(10543921465).jpg",
     "file": "Porsche 911 - Fuchs-Felge (10543921465).jpg"
+  },
+  "images/revista/n11-vw-golf-mk2/hero.jpg": {
+    "author": "Thibautsl",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Golf_2_Gti_front.JPG",
+    "file": "Golf 2 Gti front.JPG"
+  },
+  "images/revista/n11-vw-golf-mk2/gti-vermell.jpg": {
+    "author": "Charles01",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_GTI_arriving_Schaffen-Diest_2018.jpg",
+    "file": "Volkswagen Golf GTI arriving Schaffen-Diest 2018.jpg"
+  },
+  "images/revista/n11-vw-golf-mk2/interior.jpg": {
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Volkswagen_Golf_GTI_8V_(US)_-_Red,_interior.jpg",
+    "file": "1992 Volkswagen Golf GTI 8V (US) - Red, interior.jpg"
+  },
+  "images/revista/n11-vw-golf-mk2/motor-16v.jpg": {
+    "author": "ItsGrimUpNorth at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Golf2_16v_bay.jpg",
+    "file": "Golf2 16v bay.jpg"
+  },
+  "images/revista/n11-vw-golf-mk2/ral-li-portugal.jpg": {
+    "author": "_morgado",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Slide_Agfachrome_Rallye_de_Portugal_1988_Montejunto_004_(26528003285).jpg",
+    "file": "Slide Agfachrome Rallye de Portugal 1988 Montejunto 004 (26528003285).jpg"
+  },
+  "images/revolucions/llanta-mercedes-bundt.webp": {
+    "author": "Prova MO",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Bundt_wheel_on_280_SL.jpg",
+    "file": "Mercedes Bundt wheel on 280 SL.jpg"
   }
 };
 
