@@ -3,6 +3,19 @@
 // afegeix-hi una entrada en aquest array (la més nova, a dalt) i les fotos a images/revista/<id>/.
 window.revistaIndex = [
   {
+    id: 'n12-seat-600',
+    num: 12,
+    title: "SEAT 600: la pilota de Barcelona que va posar un país sencer en moviment",
+    standfirst: "El maig del 1957 va sortir de la Zona Franca el primer 600. Mesurava poc més de tres metres, costava 65.000 pessetes sense impostos i en setze anys en van sortir gairebé 800.000 unitats.",
+    date: '2026-12-28',
+    dateLabel: 'Setmana del 28 de desembre de 2026',
+    car: 'SEAT 600',
+    carId: 39,
+    carFile: 'assets/data/cars/seat/600.js',
+    hero: 'images/revista/n12-seat-600/hero.jpg',
+    dataFile: 'assets/data/revista/n12-seat-600.js'
+  },
+  {
     id: 'n11-vw-golf-mk2',
     num: 11,
     title: "Volkswagen Golf Mk2: el compacte que es va fer gran sense perdre la gràcia",

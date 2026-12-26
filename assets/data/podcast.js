@@ -8,14 +8,14 @@ window.PODCAST = {
   launchDate: "2026-10-12",
   // Disc de la setmana: { month: "Setmana del 12 d'octubre", artist: "", album: "", year: 1975, song: "", cover: "", note: "", carYear: "" } or null
   discDelMes: {
-    month: "Setmana del 21 de desembre",
-    artist: "Nena",
-    album: "Nena",
-    year: 1983,
-    song: "99 Luftballons",
+    month: "Setmana del 28 de desembre",
+    artist: "Joan Manuel Serrat",
+    album: "Mediterráneo",
+    year: 1971,
+    song: "Mediterráneo",
     cover: "",
-    spotify: "https://open.spotify.com/album/2z3nr2MVyZZND4yJ7Ou0Ld",
-    note: "El gener del 1983 Nena publicava el seu primer disc, amb «99 Luftballons»; el setembre, Volkswagen presentava a Frankfurt el Golf Mk2, el nostre cotxe de la setmana. Dues icones de l'Alemanya Occidental del mateix any que van conquerir el món."
+    spotify: "https://open.spotify.com/album/7h6vVYPUiuDF6KKcqMdE72",
+    note: "Publicat el 1971 per Zafiro/Novola, l'any en què un de cada quatre cotxes del país era un SEAT 600. Dues icones nascudes a Barcelona que resumeixen el viatge d'estiu cap al mar."
   },
   // Newest first. spotifyEpisode = "https://open.spotify.com/episode/XXXX"
   // Leave spotifyEpisode "" while an episode is not on Spotify yet: no player is shown,
