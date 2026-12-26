@@ -1645,6 +1645,48 @@ window.imageCredits = {
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Bundt_wheel_on_280_SL.jpg",
     "file": "Mercedes Bundt wheel on 280 SL.jpg"
+  },
+  "images/revista/n12-seat-600/hero.jpg": {
+      "author": "Spanish Coches",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1966_Seat_600_D_(6133113805).jpg",
+      "file": "1966 Seat 600 D (6133113805).jpg"
+  },
+  "images/revista/n12-seat-600/placa.jpg": {
+      "author": "Estevoaei",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Alberca_-_SEAT_600.jpg",
+      "file": "La Alberca - SEAT 600.jpg"
+  },
+  "images/revista/n12-seat-600/blau-1961.jpg": {
+      "author": "Peprovira",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SEAT_600_1961_blue.JPG",
+      "file": "SEAT 600 1961 blue.JPG"
+  },
+  "images/revista/n12-seat-600/interior.jpg": {
+      "author": "Yann from Madrid, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SEAT_600_interior.jpg",
+      "file": "SEAT 600 interior.jpg"
+  },
+  "images/revista/n12-seat-600/motor.jpg": {
+      "author": "euskalherrian",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SEAT_600_engine.jpg",
+      "file": "SEAT 600 engine.jpg"
+  },
+  "images/revolucions/llanta-borrani.webp": {
+      "author": "Lothar Spurzem",
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB_4,_Bj._1960,_linkes_Hinterrad(2008-06-28).JPG",
+      "file": "Aston Martin DB 4, Bj. 1960, linkes Hinterrad(2008-06-28).JPG"
   }
 };
 
