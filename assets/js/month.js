@@ -18,6 +18,7 @@
         'assets/data/cars/innocenti/mini.js',  // 7 de desembre 2026
         'assets/data/cars/mercedes/ponton.js', // 14 de desembre 2026
         'assets/data/cars/volkswagen/golf-mk2.js', // 21 de desembre 2026
+        'assets/data/cars/seat/600.js',        // 28 de desembre 2026
     ];
     const SEED = 20261012;
     const MONTHS = ['gener', 'febrer', 'març', 'abril', 'maig', 'juny', 'juliol', 'agost', 'setembre', 'octubre', 'novembre', 'desembre'];
