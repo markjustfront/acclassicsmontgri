@@ -52,6 +52,12 @@
     return '';
   }
 
+  // Playlist del club: un sol URL a assets/data/podcast.js (PODCAST.playlist)
+  function playlistUrl() {
+    var u = (window.PODCAST || {}).playlist || '';
+    return /^https:\/\/open\.spotify\.com\/playlist\/[A-Za-z0-9]+/.test(u) ? u : '';
+  }
+
   function renderDisc(d) {
     if (!d) return '';
     var src = embedAlbum(d.spotify);
@@ -65,7 +71,11 @@
       (d.song ? '<p class="rev-disc-song">Cançó destacada: «' + esc(d.song) + '»</p>' : '') +
       (d.note ? '<p class="rev-disc-note">' + esc(d.note) + '</p>' : '') +
       player +
-      (d.spotify ? '<p class="rev-disc-link"><a href="' + esc(d.spotify) + '" target="_blank" rel="noopener">Obre l\u2019àlbum a Spotify<span class="sr-only"> (s\u2019obre en una pestanya nova)</span></a></p>' : '') +
+      ((d.spotify || playlistUrl()) ? '<p class="rev-disc-link">' +
+        (d.spotify ? '<a href="' + esc(d.spotify) + '" target="_blank" rel="noopener">Obre l\u2019àlbum a Spotify<span class="sr-only"> (s\u2019obre en una pestanya nova)</span></a>' : '') +
+        (d.spotify && playlistUrl() ? '<span class="rev-disc-sep" aria-hidden="true"> · </span>' : '') +
+        (playlistUrl() ? '<a href="' + esc(playlistUrl()) + '" target="_blank" rel="noopener">Escolta-la a la playlist del club<span class="sr-only"> (s\u2019obre en una pestanya nova)</span></a>' : '') +
+      '</p>' : '') +
       '</section>';
   }
 

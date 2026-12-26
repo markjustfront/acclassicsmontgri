@@ -1,5 +1,8 @@
 // Revolucions: fill this in when the podcast launches. Empty values = section hidden or "Properament".
 window.PODCAST = {
+  // Playlist del club a Spotify: totes les cançons dels discs de la setmana, número a número.
+  // Piston hi afegeix la cançó de cada número nou cada dissabte; el web no cal tocar-lo.
+  playlist: "https://open.spotify.com/playlist/1YpVDLlRTDxcjLhUpuKdco",
   // e.g. "https://open.spotify.com/show/XXXX" (Spotify for Creators show link)
   spotifyShow: "https://open.spotify.com/show/5pncXoIyNKvPvPCb5U2esF",
   // e.g. "https://www.youtube.com/@ACClassicsMontgri" or a playlist URL

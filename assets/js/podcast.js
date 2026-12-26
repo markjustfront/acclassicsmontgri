@@ -147,6 +147,11 @@
   if (f && P.spotifyShow) { f.querySelector('a').href = P.spotifyShow; f.hidden = false; }
 })();
 
+function playlistUrl() {
+  var u = (window.PODCAST || {}).playlist || '';
+  return /^https:\/\/open\.spotify\.com\/playlist\/[A-Za-z0-9]+/.test(u) ? u : '';
+}
+
 // Disc de la setmana on the home page (secondary magazine panel — never overlaps the car)
 (function () {
   var box = document.getElementById('homeDisc');
@@ -182,5 +187,27 @@
           ? '<a class="cta cta-outline cta-sm" href="' + esc(d.spotify) + '" target="_blank" rel="noopener"><span>Escolta el disc</span><span class="sr-only"> (s\u2019obre en una pestanya nova)</span></a>'
           : '<a class="cta cta-outline cta-sm" href="#podEpTitle"><span>Veure episodis</span></a>')
       : '<a class="cta cta-outline cta-sm" href="revolucions#podDisc"><span>Escolta a Revolucions</span></a>') +
+    (document.getElementById('rev-title') && playlistUrl()
+      ? '<p class="mag-disc-playlist"><a href="' + esc(playlistUrl()) + '" target="_blank" rel="noopener">Escolta-la a la playlist del club<span class="sr-only"> (s\u2019obre en una pestanya nova)</span></a></p>'
+      : '') +
   '</div>';
+})();
+
+// La playlist de Revolucions (Spotify) — only on Revolucions, URL from PODCAST.playlist
+(function () {
+  var host = document.getElementById('revPlaylist');
+  if (!host) return;
+  var url = playlistUrl();
+  if (!url) return;
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  var id = /playlist\/([A-Za-z0-9]+)/.exec(url)[1];
+  var src = 'https://open.spotify.com/embed/playlist/' + id + '?utm_source=generator';
+  host.innerHTML =
+    '<h3 class="pod-h" id="rev-playlist-title">La playlist de Revolucions</h3>' +
+    '<p class="section-intro">Totes les cançons dels discs de la setmana, número a número.</p>' +
+    '<div class="rev-playlist-player">' +
+      '<iframe title="La playlist de Revolucions a Spotify" src="' + esc(src) + '" width="100%" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" style="border:0;border-radius:12px"></iframe>' +
+    '</div>' +
+    '<p class="rev-playlist-link"><a href="' + esc(url) + '" target="_blank" rel="noopener">Obre a Spotify<span class="sr-only"> (s\u2019obre en una pestanya nova)</span></a></p>';
+  host.hidden = false;
 })();

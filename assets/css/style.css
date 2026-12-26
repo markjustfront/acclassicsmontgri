@@ -2567,3 +2567,19 @@ h1.mag-masthead-brand {
   .rim-row { grid-template-columns: 92px 1fr; gap: 12px; }
   .rim-specs > div { grid-template-columns: 84px 1fr; }  /* caben etiquetes llargues com «Construcció» */
 }
+
+/* Revolucions: playlist del club a Spotify */
+.rev-playlist { margin: 8px 0 40px; max-width: 720px; }
+.rev-playlist[hidden] { display: none; }
+.rev-playlist .pod-h { margin-top: 0; }
+.rev-playlist .section-intro { margin-bottom: 20px; }
+.rev-playlist-player iframe { display: block; width: 100%; max-width: 100%; border-radius: 12px; box-shadow: 0 14px 34px rgba(31,24,19,.14); }
+.rev-playlist-link { margin: 12px 0 0; }
+.rev-playlist-link a, .mag-disc-playlist a { font-family: var(--font-ui); text-transform: uppercase; letter-spacing: .12em; font-size: .82rem; font-weight: 500; color: var(--gold-ink); }
+.mag-disc-playlist { margin: 12px 0 0; }
+.rev-disc-link { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.rev-disc-sep { color: var(--muted); }
+@media (max-width: 600px) {
+  .rev-disc-link { flex-direction: column; gap: 8px; }
+  .rev-disc-sep { display: none; }
+}
