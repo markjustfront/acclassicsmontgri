@@ -2583,3 +2583,35 @@ h1.mag-masthead-brand {
   .rev-disc-link { flex-direction: column; gap: 8px; }
   .rev-disc-sep { display: none; }
 }
+
+/* Revolucions: llanta de la setmana i playlist del club, costat per costat i alineades amb «La revista» */
+.rev-pair-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 32px;
+  align-items: stretch;
+  margin: 8px 0 48px;
+}
+.rev-pair-cards > .rev-rim,
+.rev-pair-cards > .rev-playlist {
+  max-width: none;
+  margin: 0;
+  min-width: 0;
+}
+.rev-pair-cards > .rev-rim { display: flex; }
+.rev-pair-cards .rim-card { flex: 1; display: flex; flex-direction: column; }
+/* La playlist omple l'alçada de la targeta de la llanta: el reproductor creix i «Obre a Spotify» queda a baix */
+/* section genèric: treu el padding i centra; aquí la playlist va a la seva columna */
+.rev-pair-cards > .rev-playlist { padding: 0; margin-left: 0; margin-right: 0; }
+.rev-pair-cards > .rev-playlist { display: grid; grid-template-rows: auto auto minmax(352px, 1fr) auto; align-content: stretch; }
+.rev-pair-cards .rev-playlist-player { display: flex; min-height: 352px; }
+.rev-pair-cards .rev-playlist-player iframe { flex: 1 1 auto; height: 100% !important; min-height: 352px; }
+/* Si en falta una, l'altra ocupa tota l'amplada, centrada */
+.rev-pair-cards:has(> #revPlaylist[hidden]),
+.rev-pair-cards:has(> #rimWeek[hidden]),
+.rev-pair-cards:has(> #rimWeek:empty) { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 900px) {
+  .rev-pair-cards { grid-template-columns: minmax(0, 1fr); gap: 36px; margin-bottom: 40px; }
+  .rev-pair-cards > .rev-playlist { display: block; }
+  .rev-pair-cards .rev-playlist-player iframe { height: 352px !important; }
+}
